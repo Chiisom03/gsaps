@@ -18,6 +18,8 @@ export default function Home() {
       y: 0,
       duration: 1,
       stagger: 0.05,
+      ease: "power4.out",
+      opacity: 1,
     })
   }, {
     scope: containerRef,

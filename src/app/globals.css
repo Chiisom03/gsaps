@@ -21,14 +21,15 @@
   @apply z-auto!;
 }
 
-::view-transition-old(root){
+::view-transition-old(root) {
   @apply isolate will-change-[transform_opacity_clip-path] z-1;
 }
 
-::view-transition-new(root){
+::view-transition-new(root) {
   @apply z-10000 animate-none!;
 }
-::view-transition-new(root){
+
+::view-transition-new(root) {
   @apply z-1 animate-none!;
 }
 
@@ -62,3 +63,7 @@ a {
 @utility col-line-span {
   @apply relative transform;
 }
+
+/* h1 .chars {
+  @apply relative will-change-transform;
+} */

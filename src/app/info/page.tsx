@@ -19,11 +19,13 @@ const Info = () => {
 
     infoText.lines?.forEach((line: HTMLElement | null) => {
       if (!line) return;
+      console.log(line)
+
       const content = line.innerHTML;
       line.innerHTML = `<span">${content}</span>`;
     });
 
-    gsap.set("#info-text p .line span", { y: 40, display: "block" });
+    gsap.set("#info-text p .line span", { y: 400, display: "block", color: 'red' });
     gsap.to("#info-text p .line span", {
       y: 0,
       duration: 2,
@@ -35,9 +37,7 @@ const Info = () => {
     return () => {
       if (infoText) infoText.revert();
     }
-  }, {
-    scope: containerRef,
-  });
+  }, { scope: containerRef });
 
 
   return (

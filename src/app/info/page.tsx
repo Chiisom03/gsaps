@@ -17,22 +17,28 @@ const Info = () => {
       lineClass: "line"
     });
 
+    const spans: HTMLElement[] = [];
+
     infoText.lines?.forEach((line: HTMLElement | null) => {
       if (!line) return;
-      console.log(line)
 
       const content = line.innerHTML;
-      line.innerHTML = `<span">${content}</span>`;
+      line.innerHTML = `<span>${content}</span>`;
+
+      const span = line.querySelector('span');
+      if (span) spans.push(span as HTMLElement);
     });
 
-    gsap.set("#info-text p .line span", { y: 400, display: "block", color: 'red' });
-    gsap.to("#info-text p .line span", {
-      y: 0,
-      duration: 2,
-      stagger: 0.075,
-      ease: "power4.out",
-      delay: 0.25,
-    })
+    if (spans.length > 0) {
+      gsap.set(spans, { y: 400, display: "block" });
+      gsap.to(spans, {
+        y: 0,
+        duration: 2,
+        stagger: 0.075,
+        ease: "power4.out",
+        delay: 0.25,
+      });
+    }
 
     return () => {
       if (infoText) infoText.revert();

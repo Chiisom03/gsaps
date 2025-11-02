@@ -18,7 +18,7 @@
 }
 
 ::view-transition-group(root) {
-  @apply z-auto!;
+  @apply !z-auto;
 }
 
 ::view-transition-old(root) {
@@ -26,11 +26,11 @@
 }
 
 ::view-transition-new(root) {
-  @apply z-10000 animate-none!;
+  @apply z-10000 !animate-none;
 }
 
 ::view-transition-new(root) {
-  @apply z-1 animate-none!;
+  @apply z-1 !animate-none;
 }
 
 
@@ -60,10 +60,15 @@ a {
   clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 1rem));
 }
 
-@utility col-line-span {
-  @apply relative transform;
+h1 .char {
+  @apply relative will-change-transform;
 }
 
-/* h1 .chars {
+#info-text p .line {
+  @apply clip-path-polygon;
+}
+
+#info-text p .line span {
   @apply relative will-change-transform;
-} */
+}
+

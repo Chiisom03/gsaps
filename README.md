@@ -1,36 +1,134 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ GSAP Animations Playground
 
-## Getting Started
+A modern, animated portfolio website built with Next.js, GSAP, and smooth scrolling effects. This project showcases advanced web animations, view transitions, and interactive UI elements.
 
-First, run the development server:
+## 🚀 Features
+
+- **Smooth Scroll Animation** - Powered by Lenis for buttery-smooth scrolling
+- **GSAP Animations** - Complex text and element animations using GSAP
+- **View Transitions** - Seamless page transitions with custom animations
+- **Split Type Effects** - Text splitting and line-by-line animations
+- **Responsive Design** - Tailwind CSS v4 for modern, responsive styling
+- **Type-Safe** - Full TypeScript support
+- **Performance Optimized** - Next.js 16 with App Router
+
+## 🛠️ Tech Stack
+
+### Core
+- **[Next.js 16](https://nextjs.org/)** - React framework with App Router
+- **[React 18](https://react.dev/)** - UI library
+- **[TypeScript](https://www.typescriptlang.org/)** - Type safety
+
+### Animation & Interactions
+- **[GSAP 3](https://gsap.com/)** - Professional animation library
+- **[@gsap/react](https://greensock.com/react/)** - React hooks for GSAP
+- **[SplitType](https://github.com/lukePeavey/SplitType)** - Text splitting library
+- **[Lenis](https://github.com/studio-freight/lenis)** - Smooth scroll library
+- **[next-view-transitions](https://github.com/shuding/next-view-transitions)** - View transition API integration
+
+### Styling
+- **[Tailwind CSS v4](https://tailwindcss.com/)** - Utility-first CSS framework
+- Custom CSS utilities for clip-path effects
+
+## 📦 Installation
+
+Clone the repository and install dependencies:
 
 ```bash
+# Install dependencies
+bun install
+# or
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+## 🎮 Getting Started
+
+Run the development server:
+
+```bash
+bun dev
+# or
 npm run dev
 # or
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── components/
+│   │   └── nav.tsx          # Navigation with active link detection
+│   ├── context/
+│   │   └── lenis.tsx        # Lenis smooth scroll provider
+│   ├── info/
+│   │   └── page.tsx         # Info page with line-by-line text animations
+│   ├── projects/
+│   │   └── page.tsx         # Projects showcase page
+│   ├── globals.css           # Global styles and Tailwind config
+│   ├── layout.tsx            # Root layout with providers
+│   └── page.tsx              # Home page with character animations
+```
 
-## Learn More
+## 🎨 Key Features
 
-To learn more about Next.js, take a look at the following resources:
+### Character-by-Character Animations
+- Text splits into individual characters
+- Staggered entrance animations with GSAP
+- Smooth easing functions (`power4.out`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Line-by-Line Text Effects
+- SplitType for automatic line splitting
+- Vertical slide-up animations
+- Custom clip-path utilities
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Smooth Page Transitions
+- View Transition API integration
+- Custom clip-path reveal animations
+- Opacity and transform transitions
 
-## Deploy on Vercel
+### Navigation
+- Active link highlighting
+- Smooth scroll behavior
+- Route-based styling
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🧪 Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `bun dev` - Start development server
+- `bun build` - Build for production
+- `bun start` - Start production server
+- `bun lint` - Run ESLint
+
+## 🎯 Development Notes
+
+### GSAP Animations
+- Use `useGSAP` hook for React integration
+- Always scope animations to prevent memory leaks
+- Use refs for component-scoped animations
+
+### View Transitions
+- Configured in `layout.tsx` with `ViewTransitions` wrapper
+- Custom animations defined in navigation component
+- View transition pseudo-elements styled in `globals.css`
+
+### Styling
+- Tailwind CSS v4 with custom utilities
+- Custom clip-path polygon utility for text effects
+- Global CSS resets handled by Tailwind Preflight
+
+## 📝 License
+
+This project is private and for learning purposes.
+
+---
+
+Built with ❤️ using Next.js, GSAP, and modern web technologies.

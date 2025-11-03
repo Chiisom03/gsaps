@@ -27,7 +27,7 @@ export default function Home() {
   return (
     <div id="hero-text" ref={containerRef} className="w-screen h-svh flex items-center justify-center bg-background text-center">
       <h1 className="hero-text w-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 uppercase text-white text-[20vw] font-extrabold tracking-[0.5rem] leading-none clip-path-polygon">
-        Hello
+        I&apos;m iris
       </h1>
     </div>
   );
